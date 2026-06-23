@@ -1,0 +1,29 @@
+# Zig build artifacts
+*.o
+*.tar
+*.tar.*
+
+# Compiled binaries (scripts that produce executables)
+pokemon
+facts
+jokes
+quotes
+
+# Zig cache
+.zig-cache/
+zig-out/
+
+# Temporary files
+/tmp/pokeImg.png
+
+# Project-specific
+coolPokemons.txt
+doc.zig
+
+# Compiled cypher binaries
+cyphers/cesar
+cyphers/base64
+
+# OS files
+.DS_Store
+Thumbs.db
